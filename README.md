@@ -4,7 +4,7 @@
 
 ## Description
 
-This repository implements a finite element method to solve the scalar wave equation in 2D Euclidean space. This project was compelted as the
+This repository implements a finite element method to solve the scalar wave equation in 2D Euclidean space. This project was completed as the
 course project for *CS 150: Large-Scale Methods in Scientific Computing* during the Fall 2026 semester as Tufts University.
 
 ## Contributions
